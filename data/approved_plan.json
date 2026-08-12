@@ -1,0 +1,11 @@
+{
+  "goal": "学习Agent的RAG基础概念与流程",
+  "steps": [
+    "阅读RAG原理概述及Agent集成方式",
+    "动手实现一个简单RAG检索示例",
+    "总结要点并规划下一步"
+  ],
+  "estimated_minutes": 30,
+  "status": "approved",
+  "learner_request": "我每天只有 30 分钟，想学习 Agent 的 RAG。"
+}

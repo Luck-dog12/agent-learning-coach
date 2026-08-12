@@ -1,0 +1,4 @@
+[
+  {"question": "工具调用由哪三步组成？", "expected_source": "tool-calling.md", "should_refuse": false},
+  {"question": "今天上海天气如何？", "expected_source": null, "should_refuse": true}
+]
